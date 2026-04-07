@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div id="container">
+        <table id="city">
+            <tr>
+                <td>City</td>
+                <td id="city-name"></td>
+            </tr>
+            <tr>
+                <td>Country</td>
+                <td id="city-country"></td>
+            </tr>
+        </table>
+    </div>
+    <form name="cityForm" method="POST" id="city-form">
+        <input type="text" name="city" placeholder="City name" />
+        <input type="text" name="country" placeholder="Country name" />
+        <input type="submit" name="button" value="Add City">
+    </form>
+    <tr>
+        <td id="city-actions">
+            <button id="button-edit">Edit</button>
+            <button id="button-save">Save</button>
+        </td>
+    </tr>
+    <div id="back">
+        <a href="./index.html">BACK</a>
+    </div>
+    <script src="city.js"></script>
+</body>
+
+</html>
